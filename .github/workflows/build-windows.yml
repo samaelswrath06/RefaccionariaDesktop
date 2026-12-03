@@ -45,7 +45,6 @@ jobs:
           }
           Stop-Process -Id $process.Id -Force
       - name: Publicar EXE como artefacto descargable
-        if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with:
           name: RefaccionariaDesktop-Windows-x64
